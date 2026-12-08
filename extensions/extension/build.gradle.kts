@@ -3,5 +3,5 @@ extension {
 }
 
 android {
-    namespace = "app.takah.extension"
+    namespace = "app.renji.extension"
 }

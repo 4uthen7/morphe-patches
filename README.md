@@ -1,4 +1,4 @@
-# 🧩 Takah Patches
+# 🧩 Renji Patches
 
 Android アプリ向けの自作 [Morphe](https://morphe.software) パッチ。
 
@@ -36,9 +36,9 @@ https://github.com/4uthen7/morphe-patches
 java -jar morphe-desktop-*-all.jar patch --patches=patches/build/libs/patches-<version>.mpp app.apk
 ```
 
-- パッチ本体: `patches/src/main/kotlin/app/takah/patches/`
+- パッチ本体: `patches/src/main/kotlin/app/renji/patches/`
 - ランタイム拡張 (dex 同梱の Java コード): `extensions/extension/`
-- 対象アプリとバージョン: `patches/src/main/kotlin/app/takah/patches/shared/Constants.kt`
+- 対象アプリとバージョン: `patches/src/main/kotlin/app/renji/patches/shared/Constants.kt`
 - バンドルのバージョン: `gradle.properties`
 - ビルドには JDK 21 と Android SDK (platform 36 / build-tools 36.0.0) が必要。
   依存は GitHub Packages から取得するため、`~/.gradle/gradle.properties` に

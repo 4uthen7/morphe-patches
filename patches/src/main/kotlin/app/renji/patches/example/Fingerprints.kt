@@ -1,4 +1,4 @@
-package app.takah.patches.example
+package app.renji.patches.example
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.InstructionLocation.MatchAfterImmediately
