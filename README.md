@@ -19,12 +19,11 @@ https://github.com/4uthen7/morphe-patches
 ## パッチ一覧
 
 <!-- PATCHES_START -->
+> **[v1.0.0-dev.1](https://github.com/4uthen7/morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-<!-- このセクションは release.yml がリリース時に自動生成する。手で編集しないこと。
-     各パッチの詳細は PATCHES.md に出力される。 -->
-
-#### 最初のリリースができるとここにパッチ一覧が表示されます。
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**XYZ app**](PATCHES.md#xyz-app-comexampleapp) | 1 | `2.0.0`, `1.0.2` | [`com.example.app`](https://play.google.com/store/apps/details?id=com.example.app) |
 <!-- PATCHES_END -->
 
 ## 開発
