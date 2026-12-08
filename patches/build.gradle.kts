@@ -10,11 +10,11 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.takah.patches"
+group = "app.renji.patches"
 
 patches {
     about {
-        name = "Takah Patches"
+        name = "Renji Patches"
         description = "Patches for apps I like"
         source = "https://github.com/4uthen7/morphe-patches"
         author = "4uthen7"
