@@ -2,13 +2,13 @@
 // TODO: Delete this patch and the example patch extension code.
 //
 
-package app.template.patches.example
+package app.takah.patches.example
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
-import app.template.patches.shared.Constants.COMPATIBILITY_EXAMPLE
+import app.takah.patches.shared.Constants.COMPATIBILITY_EXAMPLE
 
-private const val EXTENSION_CLASS = "Lapp/template/extension/ExamplePatch;"
+private const val EXTENSION_CLASS = "Lapp/takah/extension/ExamplePatch;"
 
 @Suppress("unused")
 val examplePatch = patch(
